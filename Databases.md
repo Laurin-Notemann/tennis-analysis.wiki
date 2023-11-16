@@ -1,5 +1,10 @@
+# Introduction
+The purpose of my wy web-app "Tennis-Analysis" (working title) is to keep track of regional matches. Every input is user based, which means every user has to create their own players, teams and matches they want to keep track of. 
+
+The idea is to be able to have stats of individual Players or Teams and see how they perform, but also how they were able to perform in their matches. It's more for users who watch tennis games rather than people who are actually playing.
+
 # Use Cases
-use cases are
+The use cases are:
 - register and login user
 - CRUD operations on 
   - players
