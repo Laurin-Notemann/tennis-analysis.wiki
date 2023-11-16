@@ -22,6 +22,7 @@ The use cases are:
 
 ## Initial Diagram
 This is my initial design, which I found to be problematic because the team is connected to basically every single other table.
+
 <img src="https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/829ed78f-4367-46d3-8072-e209d672534e" width="400" />
 
 ## Final Diagram
