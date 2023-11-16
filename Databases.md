@@ -22,4 +22,6 @@ use cases are
 <img src="https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/f58cc101-6031-46ee-a35a-f76b44190f0e" width="500" />
 
 ### Reason for Relation changes:
-Removal of winner from games, matches and sets tables because the winner can get deduced through the points table. 
+- Removal of winner from games, matches and sets tables because the winner can get deduced through the points table. 
+- Addition of stats table to get more information about the match and get more insights
+- Addition of Refresh Token to store the session of each user
