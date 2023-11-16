@@ -5,13 +5,13 @@ The idea is to be able to have stats of individual Players or Teams and see how 
 
 # Use Cases
 The use cases are:
-- register and login user
+- register and login user (implemented)
 - CRUD operations on 
-  - players
-  - teams
-  - matches
-- view stats of individual players
-- four buttons in match view to change current score of the match
+  - players (implemented)
+  - teams (implemented)
+  - matches (missing)
+- view stats of individual players (missing)
+- four buttons in match view to change current score of the match (missing)
   - server scores
   - receiver scores
   - double fault (server hits into the net twice receiver gets point)
