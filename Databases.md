@@ -30,3 +30,6 @@ The use cases are:
 - Removal of winner from games, matches and sets tables because the winner can get deduced through the points table. 
 - Addition of stats table to get more information about the match and get more insights
 - Addition of Refresh Token to store the session of each user
+
+# Contribution
+Since I have been working by myself on this project I have done all the contributions.
