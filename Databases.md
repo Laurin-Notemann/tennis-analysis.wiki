@@ -16,7 +16,10 @@ use cases are
 # Er Diagrams
 
 ## Initial Diagram
-![second-er-diagram](https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/829ed78f-4367-46d3-8072-e209d672534e)
+<img src="https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/829ed78f-4367-46d3-8072-e209d672534e" width="300" />
 
 ## Final Diagram
-![final-er-diagram](https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/f58cc101-6031-46ee-a35a-f76b44190f0e)
+<img src="https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/f58cc101-6031-46ee-a35a-f76b44190f0e" width="300" />
+
+### Reason for Relation changes:
+Removal of winner from games, matches and sets tables because the winner can get deduced through the points table. 
