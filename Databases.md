@@ -16,5 +16,7 @@ use cases are
 # Er Diagrams
 
 ## Initial Diagram
+![second-er-diagram](https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/829ed78f-4367-46d3-8072-e209d672534e)
+
 ## Final Diagram
 ![final-er-diagram](https://github.com/Laurin-Notemann/tennis-analysis/assets/47634664/f58cc101-6031-46ee-a35a-f76b44190f0e)
